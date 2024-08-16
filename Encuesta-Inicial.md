@@ -1,21 +1,5 @@
 
-* Describa las situaciones por las que usted crea una alarma en su celular.	
-* ¿Que tan seguido programa ud una alarma?	de lunes a viernes, fines de semana, actividades especificas
-* ¿Cada cuánto el usuario debe crear una alarma? 	
-* ¿Por qué necesita crear una alarma? 	
-* ¿Qué retos enfrenta al momento de programar una alarma desde el celular? 	Seleccione 5 palabaras que describan su emocion o sensacion al moemtno de progrmaar la alarma. 
-* ¿qué ocurre si se pierde una alarma.?	
-* ¿Y qué problemas genera para el usuario de su aplicación si la alarma se pierde?	
-* ¿Cómo le hace sentir el configurar la alarma?	
-* ¿Cómo le hace sentir el perder la alarma?	
-* ¿Cómo se siente por perder una alarma?	
-* ¿Cómo se siente si su alarma funciona?	
-* ¿Siente que existe alguna forma en la que estos retos pueden ser solucionados?	
-* Además de crear una alarma en su celular ¿Qué otras estrategias puede o podría utilizar?	
-* Imagine que no hay limitaciones de presupuesto o tecnología, si pudiera cambiar algo que le ayude con sus alarmas, ¿qué mejoraría primero?	Abierta
-Sabiendo que debes usar una alarma eres de los usuarios que no la progrma?	
-* Si o no
-	
+
 
 0.	¿Seleccione el sistema operativo de su celular?
 * o	Android (Google/Gmail)
@@ -116,19 +100,35 @@ Sabiendo que debes usar una alarma eres de los usuarios que no la progrma?
 * o	Lenta
 * o	Muy lenta
 
-15.	¿Recomendarías esta aplicación a otros usuarios?
+14.	¿Recomendarías esta aplicación a otros usuarios?
 * o	Definitivamente sí
 * o	Probablemente sí
 * o	No estoy seguro
 * o	Probablemente no
 * o	Definitivamente no
 
+15. ¿Cómo te afecta cuando no escuchas o pierdes una alarma? (Elige la opción que mejor te describa)
+
+* o No me afecta en absoluto.
+* o Me causa un leve inconveniente.
+* o Me genera estrés o preocupación.
+* o Me retrasa significativamente en mis actividades.
+* o Otro (especificar).
+
+16. "Además de crear una alarma en su celular, ¿qué otras estrategias utiliza o podría utilizar para recordar sus actividades? (Seleccione todas las que apliquen)"
+
+* o Notas en papel o post-its.
+* o Agenda física o digital.
+* o Recordatorios por correo electrónico.
+* o Aplicaciones de gestión de tareas (por ejemplo, Todoist, Google Keep).
+* o Recordatorios verbales de amigos o familiares.
+* o Asistentes de voz (por ejemplo, Alexa, Google Assistant).
+* o Calendario en papel o digital (por ejemplo, Google Calendar).
+* o No utilizo otras estrategias.
+* o Otro (especificar).
 
 
-
-
-
-
+17. Imagine que no hay limitaciones de presupuesto o tecnología, si pudiera cambiar algo que le ayude con sus alarmas, ¿qué mejoraría primero?	Abierta
 
 
 
