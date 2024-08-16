@@ -1,3 +1,6 @@
+Nombres y Apellidos *
+
+Correo Electrónico (sabemos que algunas personas pueden no contar con un correo electrónico, sin embargo, nos es de gran utilidad conocer cuantos de los participantes cuentan con este)
 
 
 
